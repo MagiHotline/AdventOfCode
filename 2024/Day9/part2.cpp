@@ -178,7 +178,7 @@ int main(int argc, char* argv[]) {
             }
         }
         showFiles(files);
-        displayFilesNormally(files);
+        displayFiles(files);
         cout << files[fileToGetOrdered].id << " " << files[firstEmptyFile].id << endl;
         // Controllare il termine della funzione
     } while (getFirstFileWithFreeSpace(files) != getLastFileWithFreeSpace(files) && fileToGetOrdered != firstEmptyFile);
