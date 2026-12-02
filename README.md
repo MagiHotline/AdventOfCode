@@ -5,9 +5,6 @@ The challenges are solved using C++.
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 54/554 ⭐
-</h1>
-<h1 align="center">
   2026 - 24 ⭐ - Rust
 </h1>
 <a href="2026/src/days/day01.rs">
@@ -45,75 +42,6 @@ The challenges are solved using C++.
 </a>
 <a href="2026/src/days/day12.rs">
   <img src=".aoc_tiles/tiles/2026/12.png" width="203px">
-</a>
-<h1 align="center">
-  2025 - 8 ⭐ - Makefile
-</h1>
-<a href="2025/target/debug/day-1.d">
-  <img src=".aoc_tiles/tiles/2025/01.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/02.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/03.png" width="203px">
-</a>
-<a href="2025/target/debug/deps/AOC2025-57e950d4a79aa7d8.d">
-  <img src=".aoc_tiles/tiles/2025/04.png" width="203px">
-</a>
-<a href="2025/target/debug/deps/AOC2025-e85c5b1774bbc05a.d">
-  <img src=".aoc_tiles/tiles/2025/05.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/06.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/07.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/08.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/09.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/10.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/11.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/12.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/13.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/14.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/15.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/16.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/17.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/18.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/19.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/20.png" width="203px">
-</a>
-<a href="None">
-  <img src=".aoc_tiles/tiles/2025/21.png" width="203px">
-</a>
-<a href="2025/target/debug/deps/AOC2025-c22c86bbdff72e03.d">
-  <img src=".aoc_tiles/tiles/2025/22.png" width="203px">
 </a>
 <h1 align="center">
   2024 - 22 ⭐ - C++
