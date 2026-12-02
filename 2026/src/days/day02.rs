@@ -55,8 +55,8 @@ pub fn calculate_distance(program: &Vec<Waypoints>) -> i32 {
 pub fn rearrange(program: &mut Vec<Waypoints>) -> Vec<Waypoints> {
     let mut program_rearranged: Vec<Waypoints> = vec![];
     let mut to_search = Waypoints::Red;
-    // The idea is this: start from red and take count always red until they are finished
-    // and so on with the next waypoint that could be anything
+    // The idea is this: start from red and take always red until they are finished
+    // and so on with the next waypoint which for the better needs to be the previous one
     while !program.is_empty() {
         let mut i = 0;
         while i < program.len() {

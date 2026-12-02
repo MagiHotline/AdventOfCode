@@ -5,10 +5,10 @@ The challenges are solved using C++.
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 60/554 ⭐
+  Advent of Code - 54/554 ⭐
 </h1>
 <h1 align="center">
-  2026 - 30 ⭐ - Rust
+  2026 - 24 ⭐ - Rust
 </h1>
 <a href="2026/src/days/day01.rs">
   <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
@@ -45,15 +45,6 @@ The challenges are solved using C++.
 </a>
 <a href="2026/src/days/day12.rs">
   <img src=".aoc_tiles/tiles/2026/12.png" width="203px">
-</a>
-<a href="2026/src/days/day13.rs">
-  <img src=".aoc_tiles/tiles/2026/13.png" width="203px">
-</a>
-<a href="2026/src/days/day14.rs">
-  <img src=".aoc_tiles/tiles/2026/14.png" width="203px">
-</a>
-<a href="2026/src/days/day15.rs">
-  <img src=".aoc_tiles/tiles/2026/15.png" width="203px">
 </a>
 <h1 align="center">
   2025 - 8 ⭐ - Makefile
