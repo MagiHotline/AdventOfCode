@@ -5,7 +5,7 @@ The challenges are solved using C++.
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 60/552 ⭐
+  Advent of Code - 60/554 ⭐
 </h1>
 <h1 align="center">
   2026 - 30 ⭐ - Rust
