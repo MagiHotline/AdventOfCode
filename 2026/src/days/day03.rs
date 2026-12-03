@@ -88,6 +88,7 @@ pub fn calculate_squares_rot(ground: &Vec<Vec<char>>) -> u32 {
                                 || south_left_y < 0
                                 || south_left_y >= max_cols
                                 // You need diffy to be always positive so that you don't count trees twice
+                                // I only count the "right" tree corner
                                 || diffy <= 0
                             {
                                 continue;
@@ -221,14 +222,16 @@ mod tests {
     #[test]
     fn test_rot_3() {
         let input = "
-            #.###
-            .##.#
-            ##.##
-            .#.#.
-            .##.#
+            ....#..
+            .......
+            #......
+            .......
+            ......#
+            .......
+            ..#....
         ";
 
         let ground = parse_input(input);
-        assert_eq!(calculate_squares_rot(&ground), 5);
+        assert_eq!(calculate_squares_rot(&ground), 1);
     }
 }
